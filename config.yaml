@@ -1,0 +1,13 @@
+backupServer:
+  host: 192.168.100.20
+  port: 22
+  user: backup
+  remotePath: /backups
+
+backup:
+  directories:
+    - /home
+    - /var/www
+    - /etc
+
+  keepLast: 7
